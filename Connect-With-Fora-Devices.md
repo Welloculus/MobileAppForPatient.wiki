@@ -1,0 +1,3 @@
+Welloculus is announcing the support of Fora healthcare devices. 
+
+Fora (http://foracare.com/) is one of the popular healthcare devices provider. They provide various healthcare devices with Bluetooth support. Some of the devices like Blood Glucose Monitoring System, Blood Pressure Monitoring System, Pulse Oximeter etc. These all devices work with Bluetooth connectivity to mobile devices via using Fora connectivity library (https://github.com/BaiyuY/AndroidAppPCLink).
